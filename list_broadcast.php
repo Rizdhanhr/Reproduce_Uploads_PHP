@@ -99,7 +99,7 @@ if (isset($canAccess["code"]) && $canAccess["code"] != $auth->getSuccessCode()) 
 		$columns2[] = $col;
 	}
 
-	$search = addslashes($search);
+	// $search = addslashes($search);
 	$filter = "";
 	if ($search != "") {
 		foreach ($columns2 as $col) {
