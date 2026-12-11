@@ -18,7 +18,7 @@ $dir = isset($_REQUEST['order'][0]['dir']) ? trim($_REQUEST['order'][0]['dir']) 
 
 // 3. Vulnerability: Variabel masuk langsung ke string query
 $query = "SELECT id FROM users";
-$query .= " WHERE username = '$username' AND id = '$id'";
+$query .= " WHERE username = $username AND id = $id";
 
 
 
